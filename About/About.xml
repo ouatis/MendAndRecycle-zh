@@ -23,6 +23,15 @@
                 </li>
         </modDependencies>
 	<description>
-	*1.7 / 1.6 / 1.5 / 1.4 版支持已更新，其实汉化内容没有变化。本模组添加了一张维修工作台，用于修补衣物和修理武器，还可以把衣物（包括死者衣物）回收成原始材料，这一点非常重要。
+	*1.7 / 1.6 / 1.5 / 1.4 版支持已更新，其实汉化内容没有变化。
+
+	本模组添加了一张维修工作台，用于修补衣物和修理武器，还可以把衣物（包括死者衣物）回收成原始材料，这一点非常重要。
+
+	本汉化已开源，GitHub 仓库中的提交始终是最新版本：
+	https://github.com/ouatis/MendAndRecycle-zh
+
+	每次游戏大版本更新后，如果创意工坊页面还没来得及同步，你可以直接让你的 AI 读取上述开源仓库的最新版本，无需等待 Steam 更新。参考提示词：
+
+	请读取 https://github.com/ouatis/MendAndRecycle-zh 的最新版本，根据我本机当前的 RimWorld 版本和原模组 MendAndRecycle，帮我在本地准备一份干净的汉化包（不含 .git；如有需要，在 About/About.xml 的 supportedVersions 中补充当前版本号并核对新增或变更的文本），放到 RimWorld 的本地 Mods 目录，不要改动我的存档。
 	</description>
 </ModMetaData>
