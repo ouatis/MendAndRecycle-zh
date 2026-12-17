@@ -27,11 +27,15 @@
 
 	本模组添加了一张维修工作台，用于修补衣物和修理武器，还可以把衣物（包括死者衣物）回收成原始材料，这一点非常重要。
 
-	本汉化已开源，GitHub 仓库中的提交始终是最新版本：
-	https://github.com/ouatis/MendAndRecycle-zh
+	本汉化与原模组均在 GitHub 开源：
+	- 本汉化仓库：https://github.com/ouatis/MendAndRecycle-zh
+	- 原模组上游：https://github.com/notfood/RimWorld-MendAndRecycle
 
-	每次游戏大版本更新后，如果创意工坊页面还没来得及同步，你可以直接让你的 AI 读取上述开源仓库的最新版本，无需等待 Steam 更新。参考提示词：
+	每次游戏大版本更新后，如果 Steam 创意工坊还没同步，可以直接让你的 AI 查看上述仓库的最新提交与尚未合并的适配 PR，自行在本地更新。参考提示词：
 
-	请读取 https://github.com/ouatis/MendAndRecycle-zh 的最新版本，根据我本机当前的 RimWorld 版本和原模组 MendAndRecycle，帮我在本地准备一份干净的汉化包（不含 .git；如有需要，在 About/About.xml 的 supportedVersions 中补充当前版本号并核对新增或变更的文本），放到 RimWorld 的本地 Mods 目录，不要改动我的存档。
+	请检查 https://github.com/ouatis/MendAndRecycle-zh（汉化）和 https://github.com/notfood/RimWorld-MendAndRecycle（原模组）的最新主分支提交及尚未合并的版本适配 PR，对照我本机当前的 RimWorld 版本给出更新方案。要求：
+	1. 先向我展示目标 PR 的链接、作者和改动摘要，经我确认后再下载或安装；
+	2. 汉化只处理纯 XML 文件；如涉及原模组 C# 适配，请检查源码改动并说明风险，不要盲目信任来源不明的预编译 DLL；
+	3. 将最终干净的模组文件夹（不含 .git）安装到 Steam 的 RimWorld 本地 Mods 目录（Steam/steamapps/common/RimWorld/Mods/），不要直接修改 steamapps/workshop/content/294100/，也不要改动我的存档。
 	</description>
 </ModMetaData>
