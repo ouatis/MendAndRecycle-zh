@@ -33,9 +33,14 @@
 
 	每次游戏大版本更新后，如果 Steam 创意工坊还没同步，可以直接让你的 AI 查看上述仓库的最新提交与尚未合并的适配 PR，自行在本地更新。参考提示词：
 
-	请检查 https://github.com/ouatis/MendAndRecycle-zh（汉化）和 https://github.com/notfood/RimWorld-MendAndRecycle（原模组）的最新主分支提交及尚未合并的版本适配 PR，对照我本机当前的 RimWorld 版本给出更新方案。要求：
+	请检查 https://github.com/ouatis/MendAndRecycle-zh （汉化）和 https://github.com/notfood/RimWorld-MendAndRecycle （原模组）的最新主分支提交及尚未合并的版本适配 PR，对照我本机当前的 RimWorld 版本给出更新方案。要求：
 	1. 先向我展示目标 PR 的链接、作者和改动摘要，经我确认后再下载或安装；
 	2. 汉化只处理纯 XML 文件；如涉及原模组 C# 适配，请检查源码改动并说明风险，不要盲目信任来源不明的预编译 DLL；
 	3. 将最终干净的模组文件夹（不含 .git）安装到 Steam 的 RimWorld 本地 Mods 目录（Steam/steamapps/common/RimWorld/Mods/），不要直接修改 steamapps/workshop/content/294100/，也不要改动我的存档。
+
+	更新记录：
+	- 2026.12：补充 RimWorld 1.7 支持，公开 GitHub 仓库与 AI 自助更新提示词。
+	- 2026.03：原模组恢复更新，同步跟进至 1.6 并恢复维护。
+	- 2023.03：更新 1.4 版本支持。
 	</description>
 </ModMetaData>
